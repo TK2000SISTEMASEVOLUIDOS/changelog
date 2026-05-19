@@ -1,0 +1,23 @@
+title: Changelog público — TK2000
+description: Histórico de mudanças dos produtos públicos da TK2000.
+lang: pt-BR
+
+theme: minima
+
+plugins:
+  - jekyll-relative-links
+
+relative_links:
+  enabled: true
+  collections: true
+
+minima:
+  date_format: "%d/%m/%Y"
+  skin: auto
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - CONTRIBUTING.md
+  - vendor/
